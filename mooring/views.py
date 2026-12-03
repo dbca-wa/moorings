@@ -783,6 +783,11 @@ class RefundPaymentView(TemplateView):
                     invoice = Invoice.objects.get(reference=bi.invoice_reference)
                 RefundFailed.objects.create(booking=booking, invoice_reference=invoice.reference, refund_amount=b_total,status=0)
              order_response = place_order_submission(request)
+             # place_order_submission() makes Ledger call the success page in a
+             # separate request, which confirms this booking. Reload it so the
+             # saves below (BookingInvoice.save() also saves the booking) do not
+             # write the old temporary state back over the confirmation.
+             booking.refresh_from_db()
              new_order = Order.objects.get(basket=basket)
              new_invoice = Invoice.objects.get(order_number=new_order.number)
              new_invoice.settlement_date = None
