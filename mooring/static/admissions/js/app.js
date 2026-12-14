@@ -23318,11 +23318,7 @@ module.exports={render:function (){var _vm=this;var _h=_vm.$createElement;var _c
     attrs: {
       "href": "https://www.dbca.wa.gov.au/media/6324/download"
     }
-  }, [_vm._v("Privacy Policy")]), _vm._v(". If you have any questions about how your personal information will be handled, or if you would like to access your personal information, please contact RIA on 08 9432 9300 or email "), _c('a', {
-    attrs: {
-      "href": "mailto:privacy.rottnest@dbca.wa.gov.au"
-    }
-  }, [_vm._v("privacy.rottnest@dbca.wa.gov.au")]), _vm._v(".")])])
+  }, [_vm._v("Privacy Policy")]), _vm._v(". If you have any questions about how your personal information will be handled, or if you would like to access your personal information, please contact RIA on 08 9432 9300 or email privacy.rottnest@dbca.wa.gov.au.")])])
 },function (){var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;
   return _c('label', {
     attrs: {
