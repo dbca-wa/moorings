@@ -8,7 +8,7 @@ from reportlab.lib.utils import ImageReader
 #from mooring.models import Booking
 import re
 from docx import Document
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 from datetime import datetime, timedelta, date
 
 def docx_replace_regex(doc_obj, regex , replace, key, bold_font=False,italic_font=False, underline_font=False):
